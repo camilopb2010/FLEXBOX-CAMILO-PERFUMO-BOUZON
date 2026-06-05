@@ -1,0 +1,23 @@
+.caja-chica {
+    height: 60px;
+    background-color: aqua;
+}
+
+.caja-grande {
+    height: 150px;
+    background-color: blue;
+}
+
+.caja-mediana {
+    height: 100px;
+    background-color: blueviolet;
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: stretch;
+}
+body{
+    text-align: center;
+}

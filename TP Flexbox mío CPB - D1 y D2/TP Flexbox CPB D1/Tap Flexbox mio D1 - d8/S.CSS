@@ -1,0 +1,14 @@
+:root{
+--a:blue;
+--b:yellow;
+}
+.pantalla{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+body{
+    background: linear-gradient(to right bottom,var(--a),var(--b));
+    min-height: 100vh;
+}

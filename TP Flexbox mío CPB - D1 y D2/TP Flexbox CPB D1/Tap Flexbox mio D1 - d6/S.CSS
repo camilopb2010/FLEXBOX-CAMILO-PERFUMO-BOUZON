@@ -1,0 +1,17 @@
+.secciones{
+    display: flex;
+    order: 0 , 1, 2 ;
+    
+}
+.info{
+display: flex;
+order: 2;
+}
+.intro{
+display: flex;
+order: 1;
+}
+.destacado{
+    display: flex;
+    order: 0;
+}

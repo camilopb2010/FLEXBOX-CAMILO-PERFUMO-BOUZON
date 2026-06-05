@@ -1,0 +1,2 @@
+(2)Use flex-grow porque esta propiedad permite al elemento ocupar todo el espacio disponible, si pones 0 no funciona. Funciona en base a esta regla: Cuánto espacio extra puede absorber el item. 0 = no crece. 1 = crece
+proporcionalmente.  si se escribe flex grow 2, el espacio ocupado sera mayor a quienes tengan flex-grow 1.

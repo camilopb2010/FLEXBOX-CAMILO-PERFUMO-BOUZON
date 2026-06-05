@@ -1,0 +1,17 @@
+.logo{
+    background-image: url(descarga.png);
+    height: 200px;
+    width: 200px;
+    display:flex;
+    justify-content: flex-start;
+
+}
+.enlaces{
+    display: flex;
+    justify-content: flex-end;
+}
+.barra{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

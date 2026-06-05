@@ -1,0 +1,7 @@
+.menu-lateral{
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+gap: 14px;
+text-align: center;
+}

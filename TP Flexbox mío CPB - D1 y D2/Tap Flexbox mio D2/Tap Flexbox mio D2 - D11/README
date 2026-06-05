@@ -1,0 +1,1 @@
+(11) El flex-grow : 1 debe aplicarse a la parte que debe expandirse, ya que sino, no tomará la variable en cuenta.
